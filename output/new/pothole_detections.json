@@ -1,0 +1,182 @@
+[
+  {
+    "image_file": "images.jpeg",
+    "timestamp": 1771841108.3011904,
+    "latitude": 40.71279910876319,
+    "longitude": -74.00600055691572,
+    "width_m": 104965352.870447,
+    "length_m": 125271589.71352437,
+    "area_m2": 1.3149176618921944e+16,
+    "severity": "High",
+    "confidence": 0.596393883228302,
+    "height_at_capture": 16.42907658692016,
+    "pitch_deg": 0.5380212328742265,
+    "roll_deg": 0.002156327764598645,
+    "bbox_pixels": [
+      94,
+      95,
+      207,
+      146
+    ]
+  },
+  {
+    "image_file": "images.jpeg",
+    "timestamp": 1771841108.3011904,
+    "latitude": 40.71279910876319,
+    "longitude": -74.00600055691572,
+    "width_m": 90596650.66869324,
+    "length_m": 108720178.79946056,
+    "area_m2": 9849684059332598.0,
+    "severity": "High",
+    "confidence": 0.5474482178688049,
+    "height_at_capture": 16.42907658692016,
+    "pitch_deg": 0.5380212328742265,
+    "roll_deg": 0.002156327764598645,
+    "bbox_pixels": [
+      70,
+      65,
+      162,
+      98
+    ]
+  },
+  {
+    "image_file": "download (3).jpeg",
+    "timestamp": 1771841109.2468524,
+    "latitude": 40.71279910876319,
+    "longitude": -74.00600055691572,
+    "width_m": 184447676.36729223,
+    "length_m": 657525651.4409131,
+    "area_m2": 1.2127907856016653e+17,
+    "severity": "High",
+    "confidence": 0.7459360957145691,
+    "height_at_capture": 16.42907658692016,
+    "pitch_deg": 0.5380212328742265,
+    "roll_deg": 0.002156327764598645,
+    "bbox_pixels": [
+      38,
+      53,
+      227,
+      160
+    ]
+  },
+  {
+    "image_file": "download (1).jpeg",
+    "timestamp": 1771841109.3271136,
+    "latitude": 40.71279910876319,
+    "longitude": -74.00600055691572,
+    "width_m": 61155808.10057116,
+    "length_m": 80942577.59718557,
+    "area_m2": 4950108742699071.0,
+    "severity": "High",
+    "confidence": 0.6046342253684998,
+    "height_at_capture": 16.42907658692016,
+    "pitch_deg": 0.5380212328742265,
+    "roll_deg": 0.002156327764598645,
+    "bbox_pixels": [
+      91,
+      66,
+      178,
+      98
+    ]
+  },
+  {
+    "image_file": "download (1).jpeg",
+    "timestamp": 1771841109.3271136,
+    "latitude": 40.71279910876319,
+    "longitude": -74.00600055691572,
+    "width_m": 79474113.16781542,
+    "length_m": 99959717.78661689,
+    "area_m2": 7944209923596482.0,
+    "severity": "High",
+    "confidence": 0.6002727746963501,
+    "height_at_capture": 16.42907658692016,
+    "pitch_deg": 0.5380212328742265,
+    "roll_deg": 0.002156327764598645,
+    "bbox_pixels": [
+      113,
+      96,
+      222,
+      145
+    ]
+  },
+  {
+    "image_file": "download (1).jpeg",
+    "timestamp": 1771841109.3271136,
+    "latitude": 40.71279910876319,
+    "longitude": -74.00600055691572,
+    "width_m": 48272899489.85045,
+    "length_m": 4039853133.746994,
+    "area_m2": 1.95015424279126e+20,
+    "severity": "High",
+    "confidence": 0.544061005115509,
+    "height_at_capture": 16.42907658692016,
+    "pitch_deg": 0.5380212328742265,
+    "roll_deg": 0.002156327764598645,
+    "bbox_pixels": [
+      0,
+      102,
+      49,
+      182
+    ]
+  },
+  {
+    "image_file": "pothole_demo.jpg",
+    "timestamp": 1771841109.3719923,
+    "latitude": 40.71279910876319,
+    "longitude": -74.00600055691572,
+    "width_m": 35526774.70868413,
+    "length_m": 83239069.02853872,
+    "area_m2": 2957215652337502.0,
+    "severity": "High",
+    "confidence": 0.6514458060264587,
+    "height_at_capture": 16.42907658692016,
+    "pitch_deg": 0.5380212328742265,
+    "roll_deg": 0.002156327764598645,
+    "bbox_pixels": [
+      779,
+      398,
+      1139,
+      680
+    ]
+  },
+  {
+    "image_file": "download (2).jpeg",
+    "timestamp": 1771841109.447006,
+    "latitude": 40.71279910876319,
+    "longitude": -74.00600055691572,
+    "width_m": 117023130.73434915,
+    "length_m": 190408170.48346493,
+    "area_m2": 2.2282160227374756e+16,
+    "severity": "High",
+    "confidence": 0.613480806350708,
+    "height_at_capture": 16.42907658692016,
+    "pitch_deg": 0.5380212328742265,
+    "roll_deg": 0.002156327764598645,
+    "bbox_pixels": [
+      68,
+      73,
+      175,
+      129
+    ]
+  },
+  {
+    "image_file": "download.jpeg",
+    "timestamp": 1771841109.4717727,
+    "latitude": 40.71279910876319,
+    "longitude": -74.00600055691572,
+    "width_m": 4050730750.5578537,
+    "length_m": 4648991161.250264,
+    "area_m2": 1.883181145594811e+19,
+    "severity": "High",
+    "confidence": 0.7243560552597046,
+    "height_at_capture": 16.42907658692016,
+    "pitch_deg": 0.5380212328742265,
+    "roll_deg": 0.002156327764598645,
+    "bbox_pixels": [
+      5,
+      100,
+      183,
+      181
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "total_potholes": 9,
+  "total_area_sqm": 2.1402964736885857e+20,
+  "average_area_sqm": 2.3781071929873175e+19,
+  "severity_distribution": {
+    "Low": 0,
+    "Medium": 0,
+    "High": 9
+  },
+  "processing_date": "2026-02-23 10:05:09.496237"
+}

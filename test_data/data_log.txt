@@ -1,0 +1,11 @@
+TEST DATASET FOR POTHOLE DETECTION
+============================================================
+
+Motion type: walking
+Duration: 30 seconds
+Sampling rate: 100 Hz
+Total IMU samples: 3000
+Total GPS samples: 3000
+
+Pothole events: 4
+Height range: 1.195 - 1.228 m
